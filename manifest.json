@@ -1,21 +1,26 @@
 {
   "name": "土木工事 数量計算ツール",
   "short_name": "土木数量計算",
-  "start_url": "./index.html",
+  "description": "現場で使う土木工事の数量計算ツール",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#f4f7fb",
   "theme_color": "#1769aa",
-  "lang": "ja",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
