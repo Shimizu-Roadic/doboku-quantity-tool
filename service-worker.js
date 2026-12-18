@@ -1,5 +1,5 @@
 // 土木工事 数量計算ツール Service Worker
-const CACHE_NAME = 'doboku-quantity-tool-v6';
+const CACHE_NAME = 'doboku-quantity-tool-v10';
 const APP_SHELL = [
   './',
   './index.html',
